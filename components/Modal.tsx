@@ -35,9 +35,19 @@ const Modal: React.FC<ModalProps> = ({ isOpen, onClose, children }) => {
   }, [isOpen]);
 
   const handleClose = () => {
+    if (isAnimatingOut) return;
     playClose();
     setIsAnimatingOut(true);
-    setTimeout(onClose, 400); // match animation duration
+    setTimeout(() => {
+      onClose();
+      setIsAnimatingOut(false);
+    }, 400); // match animation duration
+  };
+
+  const handleCloseButtonClick = (event: React.MouseEvent<HTMLButtonElement>) => {
+    event.preventDefault();
+    event.stopPropagation();
+    handleClose();
   };
 
   if (!isOpen && !isAnimatingOut) return null;
@@ -56,8 +66,10 @@ const Modal: React.FC<ModalProps> = ({ isOpen, onClose, children }) => {
         onClick={(e) => e.stopPropagation()}
       >
         <button
-          onClick={handleClose}
-          className="absolute top-4 right-4 text-text-secondary hover:text-text-primary transition-colors"
+          type="button"
+          onMouseDown={(e) => e.stopPropagation()}
+          onClick={handleCloseButtonClick}
+          className="absolute top-4 right-4 z-50 p-2 text-text-secondary hover:text-text-primary transition-colors"
           aria-label="Close modal"
         >
           <XIcon size={24} />

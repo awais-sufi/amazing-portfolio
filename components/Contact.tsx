@@ -1,51 +1,74 @@
-import React, { useState } from 'react';
+import React from 'react';
 import Section from './Section';
 import { useSoundEffects } from '../hooks/useSoundEffects';
-import { CopyIcon, CheckIcon } from './icons';
+import { GithubIcon, ExternalLinkIcon } from './icons';
 
 const Contact: React.FC = () => {
     const { playClick } = useSoundEffects();
-    const [copied, setCopied] = useState(false);
-    const email = "hello@fsferdow.com";
-
-    const handleCopy = (e: React.MouseEvent) => {
-        playClick(e);
-        navigator.clipboard.writeText(email);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 2000);
-    };
+    const email = 'awais6javaid@gmail.com';
+    const phone = '+923356620397';
+    const location = 'Faisalabad / Lahore, Pakistan';
+    const linkedInUrl = 'https://www.linkedin.com/in/awaisali-exe1';
+    const githubUrl = 'https://github.com/awais-sufi';
 
     return (
         <Section id="contact" title="Get In Touch">
             <div className="max-w-2xl mx-auto text-center">
                 <p className="text-lg text-text-secondary mb-8">
-                    I'm always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious vision. Feel free to reach out.
+                    I'm open to collaboration, feedback, and opportunities to build useful web applications. Reach out by email, phone, LinkedIn, or GitHub.
                 </p>
                 
                 <div className="flex flex-col items-center gap-6">
-                    <a 
-                        href={`mailto:${email}`}
-                        onClick={(e) => playClick(e)}
-                        className="inline-block bg-accent text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-opacity-80 transition-transform transform hover:scale-105 shadow-lg hover:shadow-accent/50"
-                    >
-                        Say Hello
-                    </a>
-
-                    <div className="flex items-center gap-3 p-2 pl-4 pr-2 bg-glass-bg border border-glass-border rounded-full backdrop-blur-sm transition-all hover:border-accent/50">
-                        <span className="text-text-secondary font-medium select-all">{email}</span>
-                        <button
-                            onClick={handleCopy}
-                            className={`p-2 rounded-full transition-all duration-300 ${
-                                copied 
-                                ? 'bg-green-500 text-white' 
-                                : 'bg-background-tertiary text-text-primary hover:bg-accent hover:text-white'
-                            }`}
-                            aria-label="Copy email address"
-                            title="Copy to clipboard"
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full text-left">
+                        <a
+                            href={`mailto:${email}`}
+                            onClick={(e) => playClick(e)}
+                            className="bg-glass-bg border border-glass-border rounded-lg p-4 hover:border-accent/60 transition-colors"
                         >
-                            {copied ? <CheckIcon size={16} /> : <CopyIcon size={16} />}
-                        </button>
+                            <span className="block text-xs uppercase tracking-widest text-accent font-bold mb-1">Email</span>
+                            <span className="text-text-primary break-all">{email}</span>
+                        </a>
+
+                        <a
+                            href={`tel:${phone}`}
+                            onClick={(e) => playClick(e)}
+                            className="bg-glass-bg border border-glass-border rounded-lg p-4 hover:border-accent/60 transition-colors"
+                        >
+                            <span className="block text-xs uppercase tracking-widest text-accent font-bold mb-1">Phone</span>
+                            <span className="text-text-primary">{phone}</span>
+                        </a>
+
+                        <div className="bg-glass-bg border border-glass-border rounded-lg p-4">
+                            <span className="block text-xs uppercase tracking-widest text-accent font-bold mb-1">Location</span>
+                            <span className="text-text-primary">{location}</span>
+                        </div>
+
+                        <a
+                            href={linkedInUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={(e) => playClick(e)}
+                            className="bg-glass-bg border border-glass-border rounded-lg p-4 hover:border-accent/60 transition-colors"
+                        >
+                            <span className="block text-xs uppercase tracking-widest text-accent font-bold mb-1">LinkedIn</span>
+                            <span className="text-text-primary inline-flex items-center gap-2">
+                                awaisali-exe1
+                                <ExternalLinkIcon size={14} />
+                            </span>
+                        </a>
                     </div>
+
+                    <a 
+                        href={githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => playClick(e)}
+                        className="inline-flex items-center gap-3 bg-accent text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-opacity-80 transition-transform transform hover:scale-105 shadow-lg hover:shadow-accent/50"
+                    >
+                        <GithubIcon size={22} />
+                        <span>View GitHub</span>
+                        <ExternalLinkIcon size={18} />
+                    </a>
                 </div>
             </div>
         </Section>

@@ -13,6 +13,7 @@ import {
 import { useTheme } from '../hooks/useTheme';
 import { useSmoothScroll } from '../hooks/useSmoothScroll';
 import { useSoundEffects } from '../hooks/useSoundEffects';
+import resumeUrl from '../data/Awais Ali CV.pdf?url';
 
 interface Action {
     id: string;
@@ -67,13 +68,13 @@ const CommandPalette: React.FC = () => {
             id: 'resume',
             label: 'Download Resume',
             icon: <DownloadIcon size={18} />,
-            perform: () => window.open('/resume.pdf', '_blank')
+            perform: () => window.open(resumeUrl, '_blank')
         },
         {
             id: 'github',
             label: 'Open GitHub',
             icon: <GithubIcon size={18} />,
-            perform: () => window.open('https://github.com/fsferdows', '_blank')
+            perform: () => window.open('https://github.com/awais-sufi', '_blank')
         }
     ];
 

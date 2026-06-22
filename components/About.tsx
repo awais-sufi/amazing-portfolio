@@ -7,23 +7,24 @@ import ToolkitModal from './ToolkitModal';
 import TagCloud from './TagCloud';
 import { useSoundEffects } from '../hooks/useSoundEffects';
 import Stats from './Stats';
+import resumeUrl from '../data/Awais Ali CV.pdf?url';
 
 const skillCategories = [
-    {
-        title: "AI & Machine Learning",
-        skills: ['Python', 'PyTorch', 'TensorFlow', 'scikit-learn', 'LangChain', 'Hugging Face']
-    },
     {
         title: "Frontend Development",
         skills: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML5 & CSS3', 'Tailwind CSS']
     },
     {
-        title: "Backend & Database",
-        skills: ['Node.js', 'Express.js', 'Flask', 'PostgreSQL', 'MongoDB', 'Firebase']
+        title: "Backend Development",
+        skills: ['Node.js', 'Express.js', 'REST APIs', 'JWT Auth', 'FastAPI']
+    },
+    {
+        title: "Database & Integrations",
+        skills: ['MongoDB', 'Mongoose', 'Cloudinary', 'PayPal', 'Stripe']
     },
     {
         title: "Tools & DevOps",
-        skills: ['Docker', 'Git & GitHub', 'CI/CD']
+        skills: ['Git & GitHub', 'GitHub Actions', 'Vercel', 'Postman', 'npm']
     }
 ];
 
@@ -54,11 +55,11 @@ const About: React.FC = () => {
         <Section id="about" title="About Me">
             <div className="max-w-4xl mx-auto text-center text-text-secondary text-lg leading-relaxed mb-12">
                 <p className="mb-8">
-                    Hello! I'm Fs Ferdows, a passionate AI Researcher and Developer with a knack for turning complex problems into elegant, user-centric solutions. My journey in technology is driven by a relentless curiosity about the inner workings of intelligence, both artificial and natural.
+                    Hello! I'm Awais Sufi, a computer science student and full-stack developer focused on building practical web applications. I enjoy turning ideas into working products with clean interfaces, reliable APIs, and a steady learning-by-building mindset.
                 </p>
 
                 <a 
-                    href="/resume.pdf" 
+                    href={resumeUrl} 
                     target="_blank" 
                     rel="noopener noreferrer"
                     onClick={(e) => playClick(e)}
@@ -74,18 +75,18 @@ const About: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
                 <FeatureCard 
                     icon={<BrainCircuitIcon size={32} />} 
-                    title="AI Research & Development" 
-                    description="Specializing in large language models, computer vision, and generative AI to push the boundaries of what's possible." 
+                    title="Full-Stack Development" 
+                    description="Building React, Next.js, Node.js, Express, and MongoDB applications with real product flows and practical features." 
                 />
                 <FeatureCard 
                     icon={<CodeIcon size={32} />} 
-                    title="Full-Stack Web Expertise" 
-                    description="Building responsive, high-performance web applications with modern frameworks like React, Node.js, and TypeScript." 
+                    title="Frontend Experience" 
+                    description="Creating responsive, animated, and user-friendly interfaces with React, TypeScript, Tailwind CSS, and modern tooling." 
                 />
                 <FeatureCard 
                     icon={<ShieldCheckIcon size={32} />} 
-                    title="Ethical & Responsible AI" 
-                    description="Advocating for and implementing AI systems that are fair, transparent, and accountable to society." 
+                    title="Backend & APIs" 
+                    description="Designing REST APIs, authentication flows, database models, and integrations for full-stack applications." 
                 />
             </div>
             
@@ -96,7 +97,7 @@ const About: React.FC = () => {
 
              <div className="max-w-4xl mx-auto text-center text-text-secondary text-lg leading-relaxed mb-16">
                 <p>
-                    My expertise lies in developing and fine-tuning large language models, building robust machine learning pipelines, and creating interactive applications that bring AI to life. I'm a strong advocate for responsible AI development, focusing on fairness, transparency, and ethical considerations in every project. When I'm not deep in code or research papers, I enjoy exploring the intersection of technology and art, contributing to open-source projects, and mentoring aspiring developers.
+                    My public GitHub work includes portfolio experiences, MERN applications, ecommerce projects, dashboards, REST APIs, learning platforms, and AI experiments. I use each project to sharpen my fundamentals, improve architecture decisions, and build a portfolio that shows steady progress.
                 </p>
             </div>
 

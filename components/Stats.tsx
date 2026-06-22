@@ -2,10 +2,10 @@ import React, { useEffect, useState, useRef } from 'react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const stats = [
-    { label: 'Years Experience', value: 5, suffix: '+' },
-    { label: 'Projects Completed', value: 30, suffix: '+' },
-    { label: 'Research Papers', value: 4, suffix: '' },
-    { label: 'Contributions', value: 500, suffix: '+' }
+    { label: 'Public Repos', value: 30, suffix: '+' },
+    { label: 'Live Demos', value: 10, suffix: '+' },
+    { label: 'Core Stack Areas', value: 5, suffix: '+' },
+    { label: 'Learning Focus', value: 100, suffix: '%' }
 ];
 
 const Counter: React.FC<{ target: number; suffix: string; duration?: number }> = ({ target, suffix, duration = 2000 }) => {

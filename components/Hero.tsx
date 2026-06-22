@@ -19,7 +19,7 @@ const Hero: React.FC = () => {
                 <div className="mb-4">
                      <MagneticButton as="div" strength={20} className="inline-block">
                         <HyperText 
-                            text="Fs Ferdows" 
+                            text="Awais Sufi" 
                             className="text-4xl sm:text-5xl md:text-7xl font-extrabold text-text-primary leading-tight hover:text-accent transition-colors duration-300"
                             as="h1"
                         />
@@ -30,7 +30,7 @@ const Hero: React.FC = () => {
                     <AnimatedText 
                         as="span" 
                         className="block" 
-                        text="AI Researcher & Developer" 
+                        text="Full-Stack Developer" 
                         stagger={0.08} 
                         delay={0.5} 
                         animationClass="animate-in"
@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
                 </h2>
 
                 <p className="text-lg md:text-xl text-text-secondary max-w-3xl mx-auto mb-10 leading-relaxed">
-                    <AnimatedText text="Crafting intelligent systems and elegant web experiences. Exploring the frontiers of machine learning, from foundation models to ethical AI frameworks." stagger={0.01} delay={1.5} />
+                    <AnimatedText text="Building practical web applications with React, Next.js, Node.js, MongoDB, and clean user-focused interfaces. Learning in public through real projects and continuous improvement." stagger={0.01} delay={1.5} />
                 </p>
                 
                 <div style={{ '--animation-delay': '2.5s' } as React.CSSProperties} className="animate-fade-in-up">

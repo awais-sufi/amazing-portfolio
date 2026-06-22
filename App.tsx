@@ -30,7 +30,6 @@ import NoiseOverlay from './components/NoiseOverlay';
 import ScrollProgress from './components/ScrollProgress';
 import ParallaxBackground from './components/ParallaxBackground';
 import Experience from './components/Experience';
-import Testimonials from './components/Testimonials';
 import Preloader from './components/Preloader';
 import CommandPalette from './components/CommandPalette';
 
@@ -148,15 +147,15 @@ const App: React.FC = () => {
                             </div>
                         </Section>
 
-                        <Testimonials />
-
-                        <Section id="publications" title="Publications" onAdd={() => handleOpenModal('publication')}>
-                            <div className="space-y-8">
-                                {publications.map(pub => (
-                                    <PublicationCard key={pub.id} publication={pub} />
-                                ))}
-                            </div>
-                        </Section>
+                        {publications.length > 0 && (
+                            <Section id="publications" title="Publications" onAdd={() => handleOpenModal('publication')}>
+                                <div className="space-y-8">
+                                    {publications.map(pub => (
+                                        <PublicationCard key={pub.id} publication={pub} />
+                                    ))}
+                                </div>
+                            </Section>
+                        )}
 
                         <Section id="insights" title="AI Insights" onAdd={() => handleOpenModal('insight')}>
                             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

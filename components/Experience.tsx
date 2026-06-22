@@ -16,34 +16,34 @@ const experiences: ExperienceItem[] = [
     {
         id: 'exp-1',
         type: 'work',
-        title: 'Senior AI Researcher',
-        organization: 'DeepTech Innovations',
-        date: '2022 - Present',
-        description: 'Leading a team of 5 in developing novel transformer architectures for generative design. Published 2 papers in top-tier conferences.'
+        title: 'Full-Stack Developer',
+        organization: 'Personal Projects & GitHub',
+        date: '2025 - Present',
+        description: 'Building full-stack projects with React, Next.js, Node.js, Express, MongoDB, authentication, payment integrations, and deployment workflows.'
     },
     {
         id: 'exp-2',
         type: 'work',
-        title: 'Machine Learning Engineer',
-        organization: 'DataFlow Systems',
-        date: '2020 - 2022',
-        description: 'Engineered scalable ML pipelines for real-time fraud detection. Optimized model inference latency by 40% using quantization.'
+        title: 'Frontend Developer',
+        organization: 'Portfolio & UI Projects',
+        date: '2024 - Present',
+        description: 'Creating responsive interfaces, animated portfolio experiences, dashboards, CRUD applications, and polished React/Vite/Next.js projects.'
     },
     {
         id: 'edu-1',
         type: 'education',
-        title: 'M.Sc. in Computer Science',
-        organization: 'Tech University',
-        date: '2018 - 2020',
-        description: 'Specialization in Artificial Intelligence. Thesis on "Ethical Implications of Reinforcement Learning in Autonomous Systems".'
+        title: 'Computer Science Student',
+        organization: 'Continuous Learning',
+        date: 'Present',
+        description: 'Focused on software development fundamentals, full-stack architecture, APIs, databases, and practical problem-solving through code.'
     },
     {
         id: 'edu-2',
         type: 'education',
-        title: 'B.Sc. in Software Engineering',
-        organization: 'State College',
-        date: '2014 - 2018',
-        description: 'Graduated Summa Cum Laude. President of the ACM Student Chapter.'
+        title: 'Self-Directed Development Practice',
+        organization: 'GitHub Projects',
+        date: 'Ongoing',
+        description: 'Learning by building public projects, improving deployment habits, documenting work, and experimenting with modern web technologies.'
     }
 ];
 

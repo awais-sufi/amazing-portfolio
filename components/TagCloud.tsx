@@ -7,10 +7,10 @@ interface TagCloudProps {
 }
 
 const skills = [
-    'Python', 'PyTorch', 'TensorFlow', 'scikit-learn', 'LangChain', 'Hugging Face',
     'JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'Tailwind',
-    'Node.js', 'Express', 'Flask', 'PostgreSQL', 'MongoDB', 'Firebase',
-    'Docker', 'Git', 'CI/CD', 'Ethical AI', 'Generative AI'
+    'Node.js', 'Express', 'REST APIs', 'JWT', 'MongoDB', 'Mongoose',
+    'FastAPI', 'Python', 'OpenAI', 'Cloudinary', 'PayPal', 'Stripe',
+    'Git', 'GitHub', 'GitHub Actions', 'Vercel', 'Postman', 'npm'
 ];
 
 const TagCloud: React.FC<TagCloudProps> = ({ onTagClick }) => {

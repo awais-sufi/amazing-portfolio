@@ -1,6 +1,6 @@
 import React from 'react';
 import { Project } from '../types';
-import { GithubIcon, ExternalLinkIcon, CubeIcon } from './icons';
+import { GithubIcon, ExternalLinkIcon, CubeIcon, XIcon } from './icons';
 import { useSoundEffects } from '../hooks/useSoundEffects';
 
 interface ProjectDetailsProps {
@@ -11,9 +11,24 @@ interface ProjectDetailsProps {
 const ProjectDetails: React.FC<ProjectDetailsProps> = ({ project, onClose }) => {
     const { playClick } = useSoundEffects();
 
+    const handleClose = (event: React.MouseEvent<HTMLButtonElement>) => {
+        event.preventDefault();
+        event.stopPropagation();
+        playClick(event);
+        onClose();
+    };
+
     return (
         <div className="flex flex-col h-full -mx-6 -mt-6 md:-mx-8 md:-mt-8 mb-[-1.5rem] md:mb-[-2rem]">
              <div className="relative h-64 md:h-80 w-full shrink-0 overflow-hidden rounded-t-lg group">
+                <button
+                    type="button"
+                    onClick={handleClose}
+                    className="absolute top-4 right-4 z-30 p-2 rounded-full bg-black/50 text-white hover:bg-black/70 transition-colors backdrop-blur-sm"
+                    aria-label="Close project details"
+                >
+                    <XIcon size={22} />
+                </button>
                 <img 
                     src={project.imageUrl} 
                     alt={project.title} 

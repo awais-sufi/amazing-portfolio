@@ -67,10 +67,10 @@ const LogoLink = ({ onClick }: { onClick: (e: React.MouseEvent<HTMLAnchorElement
                 href="#hero" 
                 onClick={onClick} 
                 className="block px-2 py-1 relative group"
-                aria-label="Fs Ferdows Home"
+                aria-label="Awais Sufi Home"
             >
                  <HyperText 
-                    text="Fs Ferdows" 
+                    text="Awais Sufi" 
                     className="text-xl md:text-2xl font-black tracking-tighter text-text-primary group-hover:text-accent transition-colors duration-300"
                 />
             </a>
